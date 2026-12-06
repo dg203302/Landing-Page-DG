@@ -21,13 +21,12 @@ import debitu2 from "@/assets/debitu-2.webp";
 import debitu3 from "@/assets/debitu-3.webp";
 import debitu4 from "@/assets/debitu-4.webp";
 import debitu5 from "@/assets/debitu-5.webp";
-import zondamovLogo from "@/assets/zondamov-logo.webp";
-import zondamov1 from "@/assets/zondamov-1.webp";
-import zondamov2 from "@/assets/zondamov-2.webp";
-import zondamov3 from "@/assets/zondamov-3.webp";
-import zondamov4 from "@/assets/zondamov-4.webp";
-import zondamov5 from "@/assets/zondamov-5.webp";
-import zondamov6 from "@/assets/zondamov-6.webp";
+import zondamovLogo from "@/assets/zondamov-new-logo.webp.asset.json";
+import zondamov1 from "@/assets/zondamov-new-1.webp.asset.json";
+import zondamov2 from "@/assets/zondamov-new-2.webp.asset.json";
+import zondamov3 from "@/assets/zondamov-new-3.webp.asset.json";
+import zondamov4 from "@/assets/zondamov-new-4.webp.asset.json";
+import zondamov5 from "@/assets/zondamov-new-5.webp.asset.json";
 import loteLogo from "@/assets/lote-logo.webp";
 import lote1 from "@/assets/lote-1.webp";
 import lote2 from "@/assets/lote-2.webp";
@@ -92,7 +91,7 @@ const g = {
   ],
   habitx: [habitx1, habitx2, habitx3],
   webglassfx: [webglassfx1.url, webglassfx2.url, webglassfx3.url, webglassfx4.url, webglassfx5.url],
-  zondamov: [zondamov1, zondamov2, zondamov3, zondamov4, zondamov5, zondamov6],
+  zondamov: [zondamov1.url, zondamov2.url, zondamov3.url, zondamov4.url, zondamov5.url],
   debitu: [debitu1, debitu2, debitu3, debitu4, debitu5],
   lote: [lote1, lote2, lote3, lote4, lote5],
 };
@@ -466,7 +465,7 @@ export const content = {
           stack: ["React", "OpenStreetMap", "Liquid Glass UI", "PWA", "TypeScript"],
           links: [{ label: "Repository", url: urls.zondamov, icon: Github, primary: true }],
           gallery: g.zondamov,
-          logo: zondamovLogo,
+          logo: zondamovLogo.url,
         },
         {
           index: "07",
@@ -870,7 +869,7 @@ export const content = {
           stack: ["React", "OpenStreetMap", "Liquid Glass UI", "PWA", "TypeScript"],
           links: [{ label: "Repositorio", url: urls.zondamov, icon: Github, primary: true }],
           gallery: g.zondamov,
-          logo: zondamovLogo,
+          logo: zondamovLogo.url,
         },
         {
           index: "07",
