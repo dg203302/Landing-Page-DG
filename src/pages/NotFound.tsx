@@ -1,6 +1,6 @@
 import { useLocation } from "react-router-dom";
 import { useEffect } from "react";
-import { Helmet } from "react-helmet-async";
+import { Seo } from "@/components/Seo";
 
 const NotFound = () => {
   const location = useLocation();
@@ -11,16 +11,13 @@ const NotFound = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Page Not Found — Diego Jose Garcia</title>
-        <meta name="description" content="The page you are looking for doesn't exist. Return to Diego Jose Garcia's portfolio home." />
-        <meta name="robots" content="noindex" />
-        <meta property="og:title" content="Page Not Found — Diego Jose Garcia" />
-        <meta property="og:description" content="This page doesn't exist on Diego Jose Garcia's portfolio." />
-        <meta name="twitter:title" content="Page Not Found — Diego Jose Garcia" />
-        <meta name="twitter:description" content="This page doesn't exist on Diego Jose Garcia's portfolio." />
-        <link rel="canonical" href="https://diegogarcia-dev.com.ar/404" />
-      </Helmet>
+      <Seo
+        title="Page Not Found — Diego Jose Garcia"
+        description="The page you are looking for doesn't exist. Return to Diego Jose Garcia's portfolio home."
+        canonical="https://diegogarcia-dev.com.ar/404"
+        noIndex
+        includeAlternates={false}
+      />
       <div className="flex min-h-screen items-center justify-center bg-muted">
         <div className="text-center">
           <h1 className="mb-4 text-4xl font-bold">404</h1>

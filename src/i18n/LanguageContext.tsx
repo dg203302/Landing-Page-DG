@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, ReactNode } from "react";
+import { createContext, useContext, useMemo, ReactNode } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { content, type Lang } from "@/i18n/content";
 
@@ -19,22 +19,6 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const t = content[lang] as (typeof content)["en"];
   const other: Lang = lang === "en" ? "es" : "en";
   const otherPath = other === "es" ? "/es" : "/";
-
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.title = t.meta.title;
-    const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", t.meta.description);
-    const canonical = document.querySelector('link[rel="canonical"]');
-    if (canonical) {
-      canonical.setAttribute(
-        "href",
-        lang === "es"
-          ? "https://diegogarcia-dev.com.ar/es"
-          : "https://diegogarcia-dev.com.ar/"
-      );
-    }
-  }, [lang, t]);
 
   const value = useMemo<Ctx>(
     () => ({

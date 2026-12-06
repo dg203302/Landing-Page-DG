@@ -1,4 +1,5 @@
 import { Navigation } from "@/components/Navigation";
+import { Seo } from "@/components/Seo";
 import { BackgroundBubbles } from "@/components/BackgroundBubbles";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { Hero } from "@/components/sections/Hero";
@@ -11,6 +12,7 @@ import { Contact } from "@/components/sections/Contact";
 const Index = () => {
   return (
     <div className="relative min-h-screen">
+      <Seo />
       <BackgroundBubbles />
       <div className="relative z-10">
         <Navigation />

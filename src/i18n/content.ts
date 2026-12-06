@@ -112,9 +112,9 @@ const urls = {
 export const content = {
   en: {
     meta: {
-      title: "Diego Jose Garcia — Backend & Full Stack Web Developer",
+      title: "Diego Jose Garcia | Backend & Full Stack Web Developer",
       description:
-        "Portfolio of Diego Jose Garcia, backend-focused web developer from San Juan, Argentina. Python, Flask, Supabase, APIs and installable PWAs.",
+        "Backend-focused web developer in San Juan, Argentina. I build APIs, real-time systems and PWAs with Python, Flask, React and Supabase. View my projects.",
     },
     nav: {
       home: "Home",
@@ -490,9 +490,9 @@ export const content = {
 
   es: {
     meta: {
-      title: "Diego José García — Desarrollador Web Backend y Full Stack",
+      title: "Diego José García | Desarrollador Web Backend y Full Stack",
       description:
-        "Portfolio de Diego José García, desarrollador web backend de San Juan, Argentina. Python, Flask, Supabase, APIs y PWAs instalables.",
+        "Desarrollador web backend en San Juan, Argentina. Creo APIs, sistemas en tiempo real y PWAs con Python, Flask, React y Supabase. Conocé mis proyectos.",
     },
     nav: {
       home: "Inicio",
