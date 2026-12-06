@@ -1,0 +1,11 @@
+update public.article_automation set paused=true,pause_reason='Feature cancelled by owner',lease_token=null,lease_until=null where id=true;
+revoke all on public.articles from anon,authenticated,service_role;
+revoke all on public.article_editors from authenticated,service_role;
+revoke all on public.article_automation from authenticated,service_role;
+revoke all on public.article_jobs from authenticated,service_role;
+revoke all on function public.claim_article_job(date,uuid) from service_role;
+revoke all on function public.complete_article_job(date,uuid,text,text,jsonb) from service_role;
+comment on table public.articles is 'DEPRECATED: cancelled articles feature; empty and access revoked.';
+comment on table public.article_editors is 'DEPRECATED: cancelled articles feature; access revoked.';
+comment on table public.article_automation is 'DEPRECATED: cancelled articles feature; paused, no schedule, access revoked.';
+comment on table public.article_jobs is 'DEPRECATED: cancelled articles feature; access revoked.';

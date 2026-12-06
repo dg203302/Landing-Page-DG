@@ -8,6 +8,13 @@
       "when": 1796555581668,
       "tag": "0000_weekly_editorial_articles",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796555902150,
+      "tag": "0001_retire_cancelled_articles",
+      "breakpoints": true
     }
   ]
 }
