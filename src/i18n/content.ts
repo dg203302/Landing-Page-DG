@@ -228,7 +228,7 @@ export const content = {
         },
         {
           key: "tech",
-          period: "2017 — 2022",
+          period: "2016 — 2022",
           title: "Electronics Technician",
           place: "EPET No. 1 Ingeniero Rogelio A. Boero",
           text: "Technical training in Electronics and Computing, laying the foundation for my development in the technology field.",
@@ -606,7 +606,7 @@ export const content = {
         },
         {
           key: "tech",
-          period: "2017 — 2022",
+          period: "2016 — 2022",
           title: "Técnico en Electrónica",
           place: "EPET N.º 1 Ingeniero Rogelio A. Boero",
           text: "Formación técnica en Electrónica y Computación, que sentó las bases de mi desarrollo en el ámbito tecnológico.",
