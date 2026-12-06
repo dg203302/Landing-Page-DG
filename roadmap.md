@@ -13,3 +13,10 @@
 - [x] Añadir WebGlassFX como proyecto personal con enlaces y numeración actualizada.
 - [x] Verificar la galería, los enlaces y ambos idiomas en el navegador.
 - [x] Guardar los cambios.
+
+# Capturas de Post Credits y HabitX
+
+ [x] Revisar las pantallas actuales de ambas aplicaciones.
+ [x] Capturar vistas de escritorio y móvil y optimizarlas.
+ [x] Actualizar ambas galerías en inglés y español.
+ [x] Verificar las imágenes y la navegación y guardar los cambios.

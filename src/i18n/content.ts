@@ -33,20 +33,21 @@ import lote2 from "@/assets/lote-2.webp";
 import lote3 from "@/assets/lote-3.webp";
 import lote4 from "@/assets/lote-4.webp";
 import lote5 from "@/assets/lote-5.webp";
-import postcredits1 from "@/assets/postcredits-1.webp";
-import postcredits2 from "@/assets/postcredits-2.webp";
-import postcredits3 from "@/assets/postcredits-3.webp";
-import postcredits4 from "@/assets/postcredits-4.webp";
-import postcredits5 from "@/assets/postcredits-5.webp";
-import postcredits6 from "@/assets/postcredits-6.webp";
-import postcredits7 from "@/assets/postcredits-7.webp";
-import postcredits8 from "@/assets/postcredits-8.webp";
-import postcredits9 from "@/assets/postcredits-9.webp";
-import postcredits10 from "@/assets/postcredits-10.webp";
+import postcredits1 from "@/assets/postcredits-current-1.webp.asset.json";
+import postcredits2 from "@/assets/postcredits-current-2.webp.asset.json";
+import postcredits3 from "@/assets/postcredits-current-3.webp.asset.json";
+import postcredits4 from "@/assets/postcredits-current-4.webp.asset.json";
+import postcredits5 from "@/assets/postcredits-current-5.webp.asset.json";
+import postcredits6 from "@/assets/postcredits-current-6.webp.asset.json";
+import postcredits7 from "@/assets/postcredits-current-7.webp.asset.json";
+import postcredits8 from "@/assets/postcredits-current-8.webp.asset.json";
 import postcreditsLogo from "@/assets/postcredits-logo.webp";
-import habitx1 from "@/assets/habitx-1.webp";
-import habitx2 from "@/assets/habitx-2.webp";
-import habitx3 from "@/assets/habitx-3.webp";
+import habitx1 from "@/assets/habitx-current-1.webp.asset.json";
+import habitx2 from "@/assets/habitx-current-2.webp.asset.json";
+import habitx3 from "@/assets/habitx-current-3.webp.asset.json";
+import habitx4 from "@/assets/habitx-current-4.webp.asset.json";
+import habitx5 from "@/assets/habitx-current-5.webp.asset.json";
+import habitx6 from "@/assets/habitx-current-6.webp.asset.json";
 import habitxLogo from "@/assets/habitx-logo.webp";
 import webglassfx1 from "@/assets/webglassfx-1.webp.asset.json";
 import webglassfx2 from "@/assets/webglassfx-2.webp.asset.json";
@@ -86,10 +87,10 @@ const g = {
     trainer11, trainer12, trainer13, trainer14, trainer15,
   ],
   postcredits: [
-    postcredits1, postcredits2, postcredits3, postcredits4, postcredits5,
-    postcredits6, postcredits7, postcredits8, postcredits9, postcredits10,
+    postcredits1.url, postcredits2.url, postcredits3.url, postcredits4.url,
+    postcredits5.url, postcredits6.url, postcredits7.url, postcredits8.url,
   ],
-  habitx: [habitx1, habitx2, habitx3],
+  habitx: [habitx1.url, habitx2.url, habitx3.url, habitx4.url, habitx5.url, habitx6.url],
   webglassfx: [webglassfx1.url, webglassfx2.url, webglassfx3.url, webglassfx4.url, webglassfx5.url],
   zondamov: [zondamov1.url, zondamov2.url, zondamov3.url, zondamov4.url, zondamov5.url],
   debitu: [debitu1, debitu2, debitu3, debitu4, debitu5],
