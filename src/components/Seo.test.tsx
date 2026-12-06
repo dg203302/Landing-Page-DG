@@ -49,4 +49,14 @@ describe("multilingual SEO URLs", () => {
       expect(getAlternate("x-default")).toHaveAttribute("href", EN_URL);
     });
   });
+
+  it.each(["el-lote", "trainer", "zondamov"])("pairs canonical and hreflang for the %s case study", async (slug) => {
+    renderSeo(`/es/projects/${slug}`);
+    await waitFor(() => {
+      expect(document.head.querySelector('link[rel="canonical"]')).toHaveAttribute("href", `https://diegogarcia-dev.com.ar/es/projects/${slug}`);
+      expect(getAlternate("en")).toHaveAttribute("href", `https://diegogarcia-dev.com.ar/projects/${slug}`);
+      expect(getAlternate("es")).toHaveAttribute("href", `https://diegogarcia-dev.com.ar/es/projects/${slug}`);
+      expect(getAlternate("x-default")).toHaveAttribute("href", `https://diegogarcia-dev.com.ar/projects/${slug}`);
+    });
+  });
 });

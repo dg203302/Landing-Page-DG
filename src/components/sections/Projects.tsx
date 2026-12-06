@@ -5,9 +5,14 @@ import { Lightbox } from "@/components/Lightbox";
 import { Maximize2 } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 import type { Project } from "@/i18n/content";
+import { Link } from "react-router-dom";
+import { Button } from "@/components/ui/button";
+import { ArrowUpRight } from "lucide-react";
+import { caseStudyCopy, caseStudyPath, projectCaseStudySlug } from "@/data/caseStudies";
 
 const EditorialCard = ({ project, flip }: { project: Project; flip: boolean }) => {
-  const { t } = useLang();
+  const { t, lang } = useLang();
+  const studySlug = projectCaseStudySlug(project.name);
   const [active, setActive] = useState(0);
   const [zoom, setZoom] = useState(false);
 
@@ -173,6 +178,11 @@ const EditorialCard = ({ project, flip }: { project: Project; flip: boolean }) =
             </div>
 
             <div className="flex flex-wrap gap-2 mt-auto">
+              {studySlug && (
+                <Button variant="outline" className="rounded-none h-auto py-2.5 text-[11px] uppercase bg-background/50 border-brand text-brand hover:bg-brand/10 hover:text-brand" asChild>
+                  <Link to={caseStudyPath(studySlug, lang)}><ArrowUpRight />{caseStudyCopy[lang].read}</Link>
+                </Button>
+              )}
               {project.links.map((l) => {
                 const Icon = l.icon;
                 return (

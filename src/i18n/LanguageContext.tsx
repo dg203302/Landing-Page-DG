@@ -15,10 +15,11 @@ const LanguageContext = createContext<Ctx | null>(null);
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const location = useLocation();
   const navigate = useNavigate();
-  const lang: Lang = location.pathname.startsWith("/es") ? "es" : "en";
+  const lang: Lang = location.pathname === "/es" || location.pathname.startsWith("/es/") ? "es" : "en";
   const t = content[lang] as (typeof content)["en"];
   const other: Lang = lang === "en" ? "es" : "en";
-  const otherPath = other === "es" ? "/es" : "/";
+  const englishPath = lang === "es" ? location.pathname.slice(3) || "/" : location.pathname;
+  const otherPath = other === "es" ? `/es${englishPath === "/" ? "" : englishPath}` : englishPath;
 
   const value = useMemo<Ctx>(
     () => ({
@@ -26,9 +27,9 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
       t,
       other,
       otherPath,
-      switchLang: () => navigate(otherPath),
+      switchLang: () => navigate(`${otherPath}${location.search}${location.hash}`),
     }),
-    [lang, t, other, otherPath, navigate]
+    [lang, t, other, otherPath, navigate, location.search, location.hash]
   );
 
   return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;

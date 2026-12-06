@@ -1,9 +1,8 @@
-import { useEffect } from "react";
+import { Helmet } from "react-helmet-async";
+import { useLocation } from "react-router-dom";
 import { useLang } from "@/i18n/LanguageContext";
 
 const SITE_URL = "https://diegogarcia-dev.com.ar";
-const EN_URL = `${SITE_URL}/`;
-const ES_URL = `${SITE_URL}/es`;
 
 type SeoProps = {
   title?: string;
@@ -11,73 +10,42 @@ type SeoProps = {
   canonical?: string;
   noIndex?: boolean;
   includeAlternates?: boolean;
+  structuredData?: Record<string, unknown>[];
 };
 
-const setMeta = (attribute: "name" | "property", key: string, content: string) => {
-  let element = document.head.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`);
-  if (!element) {
-    element = document.createElement("meta");
-    element.setAttribute(attribute, key);
-    document.head.appendChild(element);
-  }
-  element.content = content;
-};
-
-const setLink = (rel: string, href: string, hreflang?: string) => {
-  const selector = hreflang
-    ? `link[rel="${rel}"][hreflang="${hreflang}"]`
-    : `link[rel="${rel}"]`;
-  let element = document.head.querySelector<HTMLLinkElement>(selector);
-  if (!element) {
-    element = document.createElement("link");
-    element.rel = rel;
-    if (hreflang) element.hreflang = hreflang;
-    document.head.appendChild(element);
-  }
-  element.href = href;
-};
-
-export const Seo = ({
-  title,
-  description,
-  canonical,
-  noIndex = false,
-  includeAlternates = true,
-}: SeoProps) => {
-  const { lang, t } = useLang();
-  const isSpanish = lang === "es";
+export const Seo = ({ title, description, canonical, noIndex = false, includeAlternates = true, structuredData = [] }: SeoProps) => {
+  const { lang, t, otherPath } = useLang();
+  const { pathname } = useLocation();
   const metaTitle = title ?? t.meta.title;
   const metaDescription = description ?? t.meta.description;
-  const canonicalUrl = canonical ?? (isSpanish ? ES_URL : EN_URL);
-  const locale = isSpanish ? "es_AR" : "en_US";
-  const alternateLocale = isSpanish ? "en_US" : "es_AR";
+  const canonicalUrl = canonical ?? `${SITE_URL}${pathname}`;
+  const enUrl = lang === "en" ? canonicalUrl : `${SITE_URL}${otherPath}`;
+  const esUrl = lang === "es" ? canonicalUrl : `${SITE_URL}${otherPath}`;
 
-  useEffect(() => {
-    document.documentElement.lang = lang;
-    document.title = metaTitle;
-
-    setMeta("name", "description", metaDescription);
-    setMeta("name", "robots", noIndex ? "noindex" : "index, follow, max-image-preview:large");
-    setLink("canonical", canonicalUrl);
-
-    document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((element) => element.remove());
-    if (includeAlternates) {
-      setLink("alternate", EN_URL, "en");
-      setLink("alternate", ES_URL, "es");
-      setLink("alternate", EN_URL, "x-default");
-    }
-
-    setMeta("property", "og:type", "website");
-    setMeta("property", "og:site_name", "Diego Jose Garcia");
-    setMeta("property", "og:title", metaTitle);
-    setMeta("property", "og:description", metaDescription);
-    setMeta("property", "og:url", canonicalUrl);
-    setMeta("property", "og:locale", locale);
-    setMeta("property", "og:locale:alternate", alternateLocale);
-    setMeta("name", "twitter:card", "summary_large_image");
-    setMeta("name", "twitter:title", metaTitle);
-    setMeta("name", "twitter:description", metaDescription);
-  }, [lang, metaTitle, metaDescription, canonicalUrl, noIndex, includeAlternates, locale, alternateLocale]);
-
-  return null;
+  return (
+    <Helmet htmlAttributes={{ lang }}>
+      <title>{metaTitle}</title>
+      <meta name="description" content={metaDescription} />
+      <meta name="robots" content={noIndex ? "noindex" : "index, follow, max-image-preview:large"} />
+      <link rel="canonical" href={canonicalUrl} />
+      {includeAlternates && [
+        <link key="en" rel="alternate" hrefLang="en" href={enUrl} />,
+        <link key="es" rel="alternate" hrefLang="es" href={esUrl} />,
+        <link key="default" rel="alternate" hrefLang="x-default" href={enUrl} />,
+      ]}
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="Diego Jose Garcia" />
+      <meta property="og:title" content={metaTitle} />
+      <meta property="og:description" content={metaDescription} />
+      <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:locale" content={lang === "es" ? "es_AR" : "en_US"} />
+      <meta property="og:locale:alternate" content={lang === "es" ? "en_US" : "es_AR"} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={metaTitle} />
+      <meta name="twitter:description" content={metaDescription} />
+      {structuredData.map((data, index) => (
+        <script key={index} type="application/ld+json">{JSON.stringify(data).replace(/</g, "\\u003c")}</script>
+      ))}
+    </Helmet>
+  );
 };

@@ -20,3 +20,10 @@
  [x] Capturar vistas de escritorio y móvil y optimizarlas.
  [x] Actualizar ambas galerías en inglés y español.
  [x] Verificar las imágenes y la navegación y guardar los cambios.
+
+# Casos de estudio bilingües
+
+- [x] Crear contenido verificable para El Lote, TrAIner y ZondaMov.
+- [x] Crear seis páginas con galerías, enlaces y cambio de idioma.
+- [x] Enlazar los casos desde los proyectos y actualizar SEO y sitemap.
+- [x] Probar las rutas, métricas, idiomas y navegación y guardar cambios.
