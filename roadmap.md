@@ -5,3 +5,11 @@
 - [x] Corregir el favicon enlazado.
 - [x] Añadir y ejecutar pruebas de canonical y hreflang.
 - [x] Verificar ambas rutas en el navegador y guardar los cambios.
+
+# WebGlassFX
+
+- [x] Analizar la web y definir contenido en inglés y español.
+- [x] Preparar y subir cinco capturas optimizadas.
+- [x] Añadir WebGlassFX como proyecto personal con enlaces y numeración actualizada.
+- [x] Verificar la galería, los enlaces y ambos idiomas en el navegador.
+- [x] Guardar los cambios.

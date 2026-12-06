@@ -49,6 +49,11 @@ import habitx1 from "@/assets/habitx-1.webp";
 import habitx2 from "@/assets/habitx-2.webp";
 import habitx3 from "@/assets/habitx-3.webp";
 import habitxLogo from "@/assets/habitx-logo.webp";
+import webglassfx1 from "@/assets/webglassfx-1.webp.asset.json";
+import webglassfx2 from "@/assets/webglassfx-2.webp.asset.json";
+import webglassfx3 from "@/assets/webglassfx-3.webp.asset.json";
+import webglassfx4 from "@/assets/webglassfx-4.webp.asset.json";
+import webglassfx5 from "@/assets/webglassfx-5.webp.asset.json";
 
 export type Lang = "en" | "es";
 
@@ -86,6 +91,7 @@ const g = {
     postcredits6, postcredits7, postcredits8, postcredits9, postcredits10,
   ],
   habitx: [habitx1, habitx2, habitx3],
+  webglassfx: [webglassfx1.url, webglassfx2.url, webglassfx3.url, webglassfx4.url, webglassfx5.url],
   zondamov: [zondamov1, zondamov2, zondamov3, zondamov4, zondamov5, zondamov6],
   debitu: [debitu1, debitu2, debitu3, debitu4, debitu5],
   lote: [lote1, lote2, lote3, lote4, lote5],
@@ -98,6 +104,8 @@ const urls = {
   postcreditsPwa: "https://www.pwastore.io/app/post-credits",
   habitx: "https://habitxapp.netlify.app",
   habitxPwa: "https://www.pwastore.io/app/habitx",
+  webglassfx: "https://dg203302.github.io/WebGlassFX/",
+  webglassfxRepo: "https://github.com/dg203302/WebGlassFX",
   zondamov: "https://github.com/dg203302/ZondaMov",
   debitu: "https://debitu.lovable.app/",
   debituRepo: "https://github.com/dg203302/SistemaClientesC",
@@ -373,10 +381,36 @@ export const content = {
           gallery: g.habitx,
           logo: habitxLogo,
         },
+        {
+          index: "04",
+          kicker: "GLASS UI TOOLKIT",
+          name: "WebGlassFX",
+          role: "JavaScript · Web Components · React",
+          myRole: "Full stack developer — library architecture, effects engine, documentation and interactive demos.",
+          result: "An open-source MIT toolkit with zero dependencies, ready for HTML, JavaScript, React or any framework through a Web Component.",
+          description:
+            "An open-source library for adding frosted and liquid glass effects to any web project. It combines real refraction, chromatic aberration, spring-based motion, accessible menus, animated bubbles and a playground that exports ready-to-use code.",
+          features: [
+            {
+              title: "Liquid glass engine",
+              text: "Presets, refraction, chromatic aberration, pointer tracking, 3D tilt, lens and ripple effects, with a graceful frosted fallback.",
+            },
+            {
+              title: "Playground & integration",
+              text: "Tune blur, saturation, radius and motion, then export JavaScript, Web Component, React, CSS-only or CDN code.",
+            },
+          ],
+          stack: ["JavaScript", "Web Components", "React", "CSS", "SVG Filters", "Zero Dependencies"],
+          links: [
+            { label: "Visit site", url: urls.webglassfx, icon: ExternalLink, primary: true },
+            { label: "Repository", url: urls.webglassfxRepo, icon: Github },
+          ],
+          gallery: g.webglassfx,
+        },
       ] as Project[],
       teamItems: [
         {
-          index: "04",
+          index: "05",
           kicker: "REAL-TIME LOYALTY",
           name: "Clientes El Lote",
           role: "Backend developer",
@@ -411,7 +445,7 @@ export const content = {
           logo: loteLogo,
         },
         {
-          index: "05",
+          index: "06",
           kicker: "REAL-TIME TRANSPORT",
           name: "ZondaMov",
           role: "Backend developer",
@@ -435,7 +469,7 @@ export const content = {
           logo: zondamovLogo,
         },
         {
-          index: "06",
+          index: "07",
           kicker: "CUSTOMER ACCOUNTS",
           name: "Debitú",
           role: "Backend developer",
@@ -751,10 +785,36 @@ export const content = {
           gallery: g.habitx,
           logo: habitxLogo,
         },
+        {
+          index: "04",
+          kicker: "KIT DE EFECTOS GLASS",
+          name: "WebGlassFX",
+          role: "JavaScript · Web Components · React",
+          myRole: "Desarrollador full stack — arquitectura de la librería, motor de efectos, documentación y demos interactivas.",
+          result: "Un toolkit open source MIT sin dependencias, listo para HTML, JavaScript, React o cualquier framework mediante un Web Component.",
+          description:
+            "Una librería open source para incorporar efectos de vidrio esmerilado y líquido en cualquier proyecto web. Combina refracción real, aberración cromática, movimiento con física de resortes, menús accesibles, burbujas animadas y un playground que exporta código listo para usar.",
+          features: [
+            {
+              title: "Motor Liquid Glass",
+              text: "Presets, refracción, aberración cromática, seguimiento del puntero, inclinación 3D, lente y ondas, con fallback esmerilado.",
+            },
+            {
+              title: "Playground e integración",
+              text: "Ajustá blur, saturación, radio y movimiento, y exportá código JavaScript, Web Component, React, CSS puro o CDN.",
+            },
+          ],
+          stack: ["JavaScript", "Web Components", "React", "CSS", "Filtros SVG", "Sin Dependencias"],
+          links: [
+            { label: "Visitar sitio", url: urls.webglassfx, icon: ExternalLink, primary: true },
+            { label: "Repositorio", url: urls.webglassfxRepo, icon: Github },
+          ],
+          gallery: g.webglassfx,
+        },
       ] as Project[],
       teamItems: [
         {
-          index: "04",
+          index: "05",
           kicker: "FIDELIZACIÓN EN TIEMPO REAL",
           name: "Clientes El Lote",
           role: "Desarrollador backend",
@@ -789,7 +849,7 @@ export const content = {
           logo: loteLogo,
         },
         {
-          index: "05",
+          index: "06",
           kicker: "TRANSPORTE EN TIEMPO REAL",
           name: "ZondaMov",
           role: "Desarrollador backend",
@@ -813,7 +873,7 @@ export const content = {
           logo: zondamovLogo,
         },
         {
-          index: "06",
+          index: "07",
           kicker: "CUENTAS DE CLIENTES",
           name: "Debitú",
           role: "Desarrollador backend",
