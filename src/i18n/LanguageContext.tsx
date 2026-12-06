@@ -18,7 +18,8 @@ export const LanguageProvider = ({ children }: { children: ReactNode }) => {
   const lang: Lang = location.pathname.startsWith("/es") ? "es" : "en";
   const t = content[lang] as (typeof content)["en"];
   const other: Lang = lang === "en" ? "es" : "en";
-  const otherPath = other === "es" ? "/es" : "/";
+  const neutralPath = location.pathname.replace(/^\/es(?=\/|$)/, "") || "/";
+  const otherPath = other === "es" ? `/es${neutralPath === "/" ? "" : neutralPath}` : neutralPath;
 
   const value = useMemo<Ctx>(
     () => ({

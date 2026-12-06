@@ -14,13 +14,129 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      article_automation: {
+        Row: {
+          id: boolean
+          last_success: string | null
+          lease_token: string | null
+          lease_until: string | null
+          pause_reason: string | null
+          paused: boolean
+          source_facts: NonNullable<Json>
+        }
+        ComputedFields: never
+        Insert: {
+          id?: boolean
+          last_success?: string | null
+          lease_token?: string | null
+          lease_until?: string | null
+          pause_reason?: string | null
+          paused?: boolean
+          source_facts?: NonNullable<Json>
+        }
+        Update: {
+          id?: boolean
+          last_success?: string | null
+          lease_token?: string | null
+          lease_until?: string | null
+          pause_reason?: string | null
+          paused?: boolean
+          source_facts?: NonNullable<Json>
+        }
+        Relationships: []
+      }
+      article_editors: {
+        Row: {
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          user_id: string
+        }
+        Update: {
+          user_id?: string
+        }
+        Relationships: []
+      }
+      article_jobs: {
+        Row: {
+          created_at: string
+          error: string | null
+          run_id: string | null
+          state: string
+          week_key: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          error?: string | null
+          run_id?: string | null
+          state: string
+          week_key: string
+        }
+        Update: {
+          created_at?: string
+          error?: string | null
+          run_id?: string | null
+          state?: string
+          week_key?: string
+        }
+        Relationships: []
+      }
+      articles: {
+        Row: {
+          content: NonNullable<Json>
+          created_at: string
+          id: string
+          project: string
+          published_at: string | null
+          slug: string
+          status: string
+          week_key: string
+        }
+        ComputedFields: never
+        Insert: {
+          content: NonNullable<Json>
+          created_at?: string
+          id?: string
+          project: string
+          published_at?: string | null
+          slug: string
+          status?: string
+          week_key: string
+        }
+        Update: {
+          content?: NonNullable<Json>
+          created_at?: string
+          id?: string
+          project?: string
+          published_at?: string | null
+          slug?: string
+          status?: string
+          week_key?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      claim_article_job: {
+        Args: { p_token: string; p_week: string }
+        Returns: boolean
+      }
+      complete_article_job: {
+        Args: {
+          p_content: Json
+          p_project: string
+          p_slug: string
+          p_token: string
+          p_week: string
+        }
+        Returns: string
+      }
+      is_article_editor: { Args: Record<PropertyKey, never>; Returns: boolean }
     }
     Enums: {
       [_ in never]: never

@@ -13,3 +13,10 @@
 - [x] Añadir WebGlassFX como proyecto personal con enlaces y numeración actualizada.
 - [x] Verificar la galería, los enlaces y ambos idiomas en el navegador.
 - [x] Guardar los cambios.
+
+# Artículos semanales
+
+- [ ] Crear artículos bilingües y espacio privado de revisión, edición y publicación.
+- [ ] Generar un borrador semanal con AI Gateway usando datos del portfolio.
+- [ ] Programar los lunes a las 09:00 de Argentina con límites, bloqueo y pausa ante errores.
+- [ ] Verificar generación real, permisos, lectura pública y pruebas.

@@ -8,6 +8,7 @@ import { Education } from "@/components/sections/Education";
 import { Services } from "@/components/sections/Services";
 import { Projects } from "@/components/sections/Projects";
 import { Contact } from "@/components/sections/Contact";
+import { ArticlesPreview } from "@/components/sections/ArticlesPreview";
 
 const Index = () => {
   return (
@@ -23,6 +24,7 @@ const Index = () => {
           <Education />
           <Services />
           <Projects />
+          <ArticlesPreview />
           <Contact />
         </main>
       </div>

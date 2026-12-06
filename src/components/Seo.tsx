@@ -11,6 +11,9 @@ type SeoProps = {
   canonical?: string;
   noIndex?: boolean;
   includeAlternates?: boolean;
+  enPath?: string;
+  esPath?: string;
+  ogType?: "website" | "article";
 };
 
 const setMeta = (attribute: "name" | "property", key: string, content: string) => {
@@ -43,6 +46,9 @@ export const Seo = ({
   canonical,
   noIndex = false,
   includeAlternates = true,
+  enPath = "/",
+  esPath = "/es",
+  ogType = "website",
 }: SeoProps) => {
   const { lang, t } = useLang();
   const isSpanish = lang === "es";
@@ -62,12 +68,12 @@ export const Seo = ({
 
     document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((element) => element.remove());
     if (includeAlternates) {
-      setLink("alternate", EN_URL, "en");
-      setLink("alternate", ES_URL, "es");
-      setLink("alternate", EN_URL, "x-default");
+      setLink("alternate", `${SITE_URL}${enPath}`, "en");
+      setLink("alternate", `${SITE_URL}${esPath}`, "es");
+      setLink("alternate", `${SITE_URL}${enPath}`, "x-default");
     }
 
-    setMeta("property", "og:type", "website");
+    setMeta("property", "og:type", ogType);
     setMeta("property", "og:site_name", "Diego Jose Garcia");
     setMeta("property", "og:title", metaTitle);
     setMeta("property", "og:description", metaDescription);
@@ -77,7 +83,7 @@ export const Seo = ({
     setMeta("name", "twitter:card", "summary_large_image");
     setMeta("name", "twitter:title", metaTitle);
     setMeta("name", "twitter:description", metaDescription);
-  }, [lang, metaTitle, metaDescription, canonicalUrl, noIndex, includeAlternates, locale, alternateLocale]);
+  }, [lang, metaTitle, metaDescription, canonicalUrl, noIndex, includeAlternates, locale, alternateLocale, enPath, esPath, ogType]);
 
   return null;
 };
