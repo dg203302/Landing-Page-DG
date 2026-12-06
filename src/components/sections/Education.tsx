@@ -1,10 +1,11 @@
 import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
-import { GraduationCap, School, BookOpen } from "lucide-react";
+import { GraduationCap, School, BookOpen, Award } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 
 const icons = {
   uni: GraduationCap,
+  assoc: Award,
   tech: School,
   primary: BookOpen,
 } as const;

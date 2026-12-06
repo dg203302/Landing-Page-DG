@@ -142,7 +142,7 @@ export const content = {
       introPre: "I'm ",
       name: "Diego Jose Garcia",
       introPost:
-        " — a backend-focused developer working with Python, Flask and Supabase, and comfortable going full stack with JavaScript when a project needs it.",
+        " — a backend-focused developer working with Python, Flask and Supabase, and comfortable going full stack with JavaScript when a project needs it. I hold an Associate Degree in Programming and I'm currently in my 4th year of a Bachelor's in Computer Science.",
       location: "San Juan, Argentina",
       ctaProjects: "View projects",
       ctaContact: "Get in touch",
@@ -218,6 +218,13 @@ export const content = {
           title: "Bachelor's Degree in Computer Science",
           place: "National University of San Juan (UNSJ) — FCEFN",
           text: "Solid foundation in programming principles, software development and project management, complementing my hands-on skills as a web developer.",
+        },
+        {
+          key: "assoc",
+          period: "2023 — December 2026",
+          title: "Associate Degree in Programming",
+          place: "National University of San Juan (UNSJ) — FCEFN",
+          text: "University technician program in programming: algorithms and data structures, databases, backend development and software engineering, completed in December 2026 while continuing the bachelor's degree.",
         },
         {
           key: "tech",
@@ -513,7 +520,7 @@ export const content = {
       introPre: "Soy ",
       name: "Diego José García",
       introPost:
-        " — desarrollador enfocado en backend con Python, Flask y Supabase, y también trabajo full stack con JavaScript cuando el proyecto lo necesita.",
+        " — desarrollador enfocado en backend con Python, Flask y Supabase, y también trabajo full stack con JavaScript cuando el proyecto lo necesita. Soy Técnico Universitario en Programación y actualmente curso el 4.º año de la Licenciatura en Ciencias de la Computación.",
       location: "San Juan, Argentina",
       ctaProjects: "Ver proyectos",
       ctaContact: "Contactarme",
@@ -589,6 +596,13 @@ export const content = {
           title: "Licenciatura en Ciencias de la Computación",
           place: "Universidad Nacional de San Juan (UNSJ) — FCEFN",
           text: "Base sólida en principios de programación, desarrollo de software y gestión de proyectos, que complementa mi experiencia práctica como desarrollador web.",
+        },
+        {
+          key: "assoc",
+          period: "2023 — diciembre 2026",
+          title: "Técnico Universitario en Programación",
+          place: "Universidad Nacional de San Juan (UNSJ) — FCEFN",
+          text: "Tecnicatura universitaria en programación: algoritmos y estructuras de datos, bases de datos, desarrollo backend e ingeniería de software, finalizada en diciembre de 2026 mientras continúa la licenciatura.",
         },
         {
           key: "tech",
