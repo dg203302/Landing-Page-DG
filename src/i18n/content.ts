@@ -348,33 +348,6 @@ export const content = {
         },
         {
           index: "02",
-          kicker: "PWA / CINEMA COMPANION APP",
-          name: "Post Credits",
-          role: "PWA · React · TMDB API",
-          myRole: "Full stack developer — TMDB integration, data layer and UI.",
-          result: "Published on PWA Store and installable as a native app on desktop and mobile.",
-          description:
-            "A modern place to explore movies, series and the people who make them: credits, scenes, trailers and cast details in a single app.",
-          features: [
-            {
-              title: "Discovery",
-              text: "Movies in theaters, trending, latest series and trending people, with a global search for titles and people.",
-            },
-            {
-              title: "Installable as PWA",
-              text: "Published on PWA Store with strong performance metrics on desktop and mobile. Installs as a native app.",
-            },
-          ],
-          stack: ["PWA", "React", "TMDB API", "Responsive"],
-          links: [
-            { label: "Visit site", url: urls.postcredits, icon: ExternalLink, primary: true },
-            { label: "PWA Store", url: urls.postcreditsPwa, icon: Download },
-          ],
-          gallery: g.postcredits,
-          logo: postcreditsLogo,
-        },
-        {
-          index: "03",
           kicker: "HABIT TRACKING WEB APP",
           name: "HabitX",
           role: "Vanilla HTML · CSS · JavaScript",
@@ -400,6 +373,33 @@ export const content = {
           gallery: g.habitx,
           logo: habitxLogo,
           video: videos.habitxEn,
+        },
+        {
+          index: "03",
+          kicker: "PWA / CINEMA COMPANION APP",
+          name: "Post Credits",
+          role: "PWA · React · TMDB API",
+          myRole: "Full stack developer — TMDB integration, data layer and UI.",
+          result: "Published on PWA Store and installable as a native app on desktop and mobile.",
+          description:
+            "A modern place to explore movies, series and the people who make them: credits, scenes, trailers and cast details in a single app.",
+          features: [
+            {
+              title: "Discovery",
+              text: "Movies in theaters, trending, latest series and trending people, with a global search for titles and people.",
+            },
+            {
+              title: "Installable as PWA",
+              text: "Published on PWA Store with strong performance metrics on desktop and mobile. Installs as a native app.",
+            },
+          ],
+          stack: ["PWA", "React", "TMDB API", "Responsive"],
+          links: [
+            { label: "Visit site", url: urls.postcredits, icon: ExternalLink, primary: true },
+            { label: "PWA Store", url: urls.postcreditsPwa, icon: Download },
+          ],
+          gallery: g.postcredits,
+          logo: postcreditsLogo,
         },
         {
           index: "04",
@@ -756,33 +756,6 @@ export const content = {
         },
         {
           index: "02",
-          kicker: "PWA / APP DE CINE",
-          name: "Post Credits",
-          role: "PWA · React · TMDB API",
-          myRole: "Desarrollador full stack — integración con TMDB, capa de datos e interfaz.",
-          result: "Publicada en PWA Store e instalable como app nativa en escritorio y móvil.",
-          description:
-            "Un lugar moderno para explorar películas, series y las personas que las hacen: créditos, escenas, tráilers y detalles del elenco en una sola app.",
-          features: [
-            {
-              title: "Descubrimiento",
-              text: "Películas en cartelera, tendencias, últimas series y personas destacadas, con búsqueda global de títulos y personas.",
-            },
-            {
-              title: "Instalable como PWA",
-              text: "Publicada en PWA Store con muy buenas métricas de rendimiento en escritorio y móvil. Se instala como app nativa.",
-            },
-          ],
-          stack: ["PWA", "React", "TMDB API", "Responsive"],
-          links: [
-            { label: "Visitar sitio", url: urls.postcredits, icon: ExternalLink, primary: true },
-            { label: "PWA Store", url: urls.postcreditsPwa, icon: Download },
-          ],
-          gallery: g.postcredits,
-          logo: postcreditsLogo,
-        },
-        {
-          index: "03",
           kicker: "APP DE SEGUIMIENTO DE HÁBITOS",
           name: "HabitX",
           role: "HTML · CSS · JavaScript vanilla",
@@ -808,6 +781,33 @@ export const content = {
           gallery: g.habitx,
           logo: habitxLogo,
           video: videos.habitxEs,
+        },
+        {
+          index: "03",
+          kicker: "PWA / APP DE CINE",
+          name: "Post Credits",
+          role: "PWA · React · TMDB API",
+          myRole: "Desarrollador full stack — integración con TMDB, capa de datos e interfaz.",
+          result: "Publicada en PWA Store e instalable como app nativa en escritorio y móvil.",
+          description:
+            "Un lugar moderno para explorar películas, series y las personas que las hacen: créditos, escenas, tráilers y detalles del elenco en una sola app.",
+          features: [
+            {
+              title: "Descubrimiento",
+              text: "Películas en cartelera, tendencias, últimas series y personas destacadas, con búsqueda global de títulos y personas.",
+            },
+            {
+              title: "Instalable como PWA",
+              text: "Publicada en PWA Store con muy buenas métricas de rendimiento en escritorio y móvil. Se instala como app nativa.",
+            },
+          ],
+          stack: ["PWA", "React", "TMDB API", "Responsive"],
+          links: [
+            { label: "Visitar sitio", url: urls.postcredits, icon: ExternalLink, primary: true },
+            { label: "PWA Store", url: urls.postcreditsPwa, icon: Download },
+          ],
+          gallery: g.postcredits,
+          logo: postcreditsLogo,
         },
         {
           index: "04",
