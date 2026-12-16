@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowUpRight, MapPin, FileDown } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
+import diegoProfile from "@/assets/diego.jpg.asset.json";
 
 export const Hero = () => {
   const { t } = useLang();
@@ -30,12 +31,13 @@ export const Hero = () => {
             >
               <div className="relative aspect-[4/5] w-44 sm:w-56 md:w-full max-w-sm mx-auto md:mr-0 overflow-hidden border border-foreground/15">
                   <img
-                    src="/favicon.png"
+                    src={diegoProfile.url}
                     alt={`${h.name} — ${h.titleTop} ${h.titleBottom}`}
                     className="w-full h-full object-cover object-top"
-                    width={640}
-                    height={640}
+                    width={400}
+                    height={400}
                     loading="eager"
+                    decoding="async"
                   />
               </div>
             </div>
