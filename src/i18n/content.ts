@@ -54,6 +54,14 @@ import webglassfx2 from "@/assets/webglassfx-2.webp.asset.json";
 import webglassfx3 from "@/assets/webglassfx-3.webp.asset.json";
 import webglassfx4 from "@/assets/webglassfx-4.webp.asset.json";
 import webglassfx5 from "@/assets/webglassfx-5.webp.asset.json";
+import trainerTrailerEn from "@/assets/trailer-trainer-en.mp4.asset.json";
+import trainerTrailerEs from "@/assets/trailer-trainer-es.mp4.asset.json";
+import habitxTrailerEn from "@/assets/trailer-habitx-en.mp4.asset.json";
+import habitxTrailerEs from "@/assets/trailer-habitx-es.mp4.asset.json";
+import trainerTrailerEnPoster from "@/assets/trailer-trainer-en-poster.webp.asset.json";
+import trainerTrailerEsPoster from "@/assets/trailer-trainer-es-poster.webp.asset.json";
+import habitxTrailerEnPoster from "@/assets/trailer-habitx-en-poster.webp.asset.json";
+import habitxTrailerEsPoster from "@/assets/trailer-habitx-es-poster.webp.asset.json";
 
 export type Lang = "en" | "es";
 
@@ -78,6 +86,7 @@ export type Project = {
   links: ProjectLink[];
   gallery: string[];
   logo?: string;
+  video?: { src: string; poster: string };
 };
 
 const g = {
@@ -95,6 +104,13 @@ const g = {
   zondamov: [zondamov1.url, zondamov2.url, zondamov3.url, zondamov4.url, zondamov5.url],
   debitu: [debitu1, debitu2, debitu3, debitu4, debitu5],
   lote: [lote1, lote2, lote3, lote4, lote5],
+};
+
+const videos = {
+  trainerEn: { src: trainerTrailerEn.url, poster: trainerTrailerEnPoster.url },
+  trainerEs: { src: trainerTrailerEs.url, poster: trainerTrailerEsPoster.url },
+  habitxEn: { src: habitxTrailerEn.url, poster: habitxTrailerEnPoster.url },
+  habitxEs: { src: habitxTrailerEs.url, poster: habitxTrailerEsPoster.url },
 };
 
 const urls = {
@@ -142,6 +158,8 @@ export const content = {
       downloadCv: "Download CV",
       myRole: "My role",
       result: "Result",
+      presentation: "Presentation",
+      playTrailer: "Play trailer",
     },
     hero: {
       badge: "Available for new projects",
@@ -326,6 +344,7 @@ export const content = {
           ],
           gallery: g.trainer,
           logo: trainerLogo,
+          video: videos.trainerEn,
         },
         {
           index: "02",
@@ -380,6 +399,7 @@ export const content = {
           ],
           gallery: g.habitx,
           logo: habitxLogo,
+          video: videos.habitxEn,
         },
         {
           index: "04",
@@ -546,6 +566,8 @@ export const content = {
       downloadCv: "Descargar CV",
       myRole: "Mi rol",
       result: "Resultado",
+      presentation: "Presentación",
+      playTrailer: "Reproducir tráiler",
     },
     hero: {
       badge: "Disponible para nuevos proyectos",
@@ -730,6 +752,7 @@ export const content = {
           ],
           gallery: g.trainer,
           logo: trainerLogo,
+          video: videos.trainerEs,
         },
         {
           index: "02",
@@ -784,6 +807,7 @@ export const content = {
           ],
           gallery: g.habitx,
           logo: habitxLogo,
+          video: videos.habitxEs,
         },
         {
           index: "04",

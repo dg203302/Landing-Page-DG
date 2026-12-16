@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Lightbox } from "@/components/Lightbox";
+import { ProjectVideo } from "@/components/ProjectVideo";
 import { Maximize2 } from "lucide-react";
 import { useLang } from "@/i18n/LanguageContext";
 import type { Project } from "@/i18n/content";
@@ -63,6 +64,20 @@ const EditorialCard = ({ project, flip }: { project: Project; flip: boolean }) =
         <div className="flex items-center gap-2 mb-5">
           <span className="h-px w-16 bg-brand" />
         </div>
+
+        {project.video && (
+          <div className="mb-8 md:mb-10">
+            <p className={`text-[10px] tracking-[0.3em] uppercase ${muted} mb-3`}>
+              {t.common.presentation}
+            </p>
+            <ProjectVideo
+              src={project.video.src}
+              poster={project.video.poster}
+              label={`${project.name} — ${t.common.presentation.toLowerCase()}`}
+              playLabel={`${t.common.playTrailer} — ${project.name}`}
+            />
+          </div>
+        )}
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
           {/* Gallery */}
