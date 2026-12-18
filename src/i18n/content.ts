@@ -33,14 +33,14 @@ import lote2 from "@/assets/lote-2.webp";
 import lote3 from "@/assets/lote-3.webp";
 import lote4 from "@/assets/lote-4.webp";
 import lote5 from "@/assets/lote-5.webp";
-import postcredits1 from "@/assets/postcredits-current-1.webp.asset.json";
-import postcredits2 from "@/assets/postcredits-current-2.webp.asset.json";
-import postcredits3 from "@/assets/postcredits-current-3.webp.asset.json";
-import postcredits4 from "@/assets/postcredits-current-4.webp.asset.json";
-import postcredits5 from "@/assets/postcredits-current-5.webp.asset.json";
-import postcredits6 from "@/assets/postcredits-current-6.webp.asset.json";
-import postcredits7 from "@/assets/postcredits-current-7.webp.asset.json";
-import postcredits8 from "@/assets/postcredits-current-8.webp.asset.json";
+import postcredits1 from "@/assets/postcredits-dec18-1.webp.asset.json";
+import postcredits2 from "@/assets/postcredits-dec18-2.webp.asset.json";
+import postcredits3 from "@/assets/postcredits-dec18-3.webp.asset.json";
+import postcredits4 from "@/assets/postcredits-dec18-4.webp.asset.json";
+import postcredits5 from "@/assets/postcredits-dec18-5.webp.asset.json";
+import postcredits6 from "@/assets/postcredits-dec18-6.webp.asset.json";
+import postcredits7 from "@/assets/postcredits-dec18-7.webp.asset.json";
+import postcredits8 from "@/assets/postcredits-dec18-8.webp.asset.json";
 import postcreditsLogo from "@/assets/postcredits-logo.webp";
 import habitx1 from "@/assets/habitx-current-1.webp.asset.json";
 import habitx2 from "@/assets/habitx-current-2.webp.asset.json";
@@ -62,6 +62,10 @@ import trainerTrailerEnPoster from "@/assets/trailer-trainer-en-poster.webp.asse
 import trainerTrailerEsPoster from "@/assets/trailer-trainer-es-poster.webp.asset.json";
 import habitxTrailerEnPoster from "@/assets/trailer-habitx-en-poster.webp.asset.json";
 import habitxTrailerEsPoster from "@/assets/trailer-habitx-es-poster.webp.asset.json";
+import postcreditsTrailerEn from "@/assets/trailer-postcredits-en.mp4.asset.json";
+import postcreditsTrailerEs from "@/assets/trailer-postcredits-es.mp4.asset.json";
+import postcreditsTrailerEnPoster from "@/assets/trailer-postcredits-en-poster.webp.asset.json";
+import postcreditsTrailerEsPoster from "@/assets/trailer-postcredits-es-poster.webp.asset.json";
 
 export type Lang = "en" | "es";
 
@@ -107,6 +111,8 @@ const g = {
 };
 
 const videos = {
+  postcreditsEn: { src: postcreditsTrailerEn.url, poster: postcreditsTrailerEnPoster.url },
+  postcreditsEs: { src: postcreditsTrailerEs.url, poster: postcreditsTrailerEsPoster.url },
   trainerEn: { src: trainerTrailerEn.url, poster: trainerTrailerEnPoster.url },
   trainerEs: { src: trainerTrailerEs.url, poster: trainerTrailerEsPoster.url },
   habitxEn: { src: habitxTrailerEn.url, poster: habitxTrailerEnPoster.url },
@@ -400,6 +406,7 @@ export const content = {
           ],
           gallery: g.postcredits,
           logo: postcreditsLogo,
+          video: videos.postcreditsEn,
         },
         {
           index: "04",
@@ -808,6 +815,7 @@ export const content = {
           ],
           gallery: g.postcredits,
           logo: postcreditsLogo,
+          video: videos.postcreditsEs,
         },
         {
           index: "04",
