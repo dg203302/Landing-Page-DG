@@ -67,10 +67,8 @@ const EditorialCard = ({ project, flip }: { project: Project; flip: boolean }) =
 
         {project.video && (
           <div className="mb-8 md:mb-10">
-            <p className={`text-[10px] tracking-[0.3em] uppercase ${muted} mb-3`}>
-              {t.common.presentation}
-            </p>
             <ProjectVideo
+              presentationLabel={t.common.presentation}
               src={project.video.src}
               poster={project.video.poster}
               label={`${project.name} — ${t.common.presentation.toLowerCase()}`}

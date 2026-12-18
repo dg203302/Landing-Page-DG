@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, Languages, Maximize2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Seo } from "@/components/Seo";
 import { Lightbox } from "@/components/Lightbox";
+import { ProjectVideo } from "@/components/ProjectVideo";
 import { BackgroundBubbles } from "@/components/BackgroundBubbles";
 import { useLang } from "@/i18n/LanguageContext";
 import { caseStudyCopy, caseStudyPath, caseStudySlugs, getCaseStudy, SITE_URL } from "@/data/caseStudies";
@@ -11,7 +12,7 @@ import NotFound from "./NotFound";
 
 export default function CaseStudy() {
   const { slug } = useParams();
-  const { lang, other, otherPath } = useLang();
+  const { lang, other, otherPath, t } = useLang();
   const study = getCaseStudy(slug, lang);
   const copy = caseStudyCopy[lang];
   const [active, setActive] = useState(0);
@@ -72,6 +73,15 @@ export default function CaseStudy() {
                 <div><dt className="text-xs uppercase text-brand mb-2">{copy.context}</dt><dd className="text-sm leading-relaxed">{study.personal ? copy.personal : copy.team}</dd></div>
               </dl>
             </div>
+
+            {project.video && (
+              <div className="pt-10 md:pt-14">
+                <ProjectVideo key={project.video.src} src={project.video.src} poster={project.video.poster}
+                  presentationLabel={t.common.presentation}
+                  label={`${project.name} — ${t.common.presentation.toLowerCase()}`}
+                  playLabel={`${t.common.playTrailer} — ${project.name}`} />
+              </div>
+            )}
 
             <section className="py-10 md:py-14 border-b border-foreground/20" aria-labelledby="product-gallery">
               <div className="flex justify-between items-end gap-4 mb-5"><h2 id="product-gallery" className="font-editorial text-2xl uppercase">{copy.gallery}</h2><span className="text-sm text-foreground/55 whitespace-nowrap shrink-0">{active + 1} / {project.gallery.length}</span></div>
